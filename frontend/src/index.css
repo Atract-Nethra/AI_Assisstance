@@ -1,0 +1,51 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================= */
+/* AI DARK THEME – GLOBAL STYLES */
+/* ============================= */
+
+html,
+body {
+  background-color: #020617;
+  color: #e5e7eb;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Gradient AI background */
+.ai-bg {
+  background: radial-gradient(
+    circle at top left,
+    #1e293b 0%,
+    #020617 60%
+  );
+}
+
+/* Glassmorphism card */
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Common card style */
+.ai-card {
+  @apply glass rounded-2xl p-6 shadow-xl text-white;
+}
+
+/* Primary AI button */
+.ai-btn {
+  @apply px-6 py-2 rounded-xl font-semibold text-white
+  bg-gradient-to-r from-cyan-500 to-blue-600
+  hover:scale-105 transition-transform duration-200;
+}
+
+/* Inputs */
+.ai-input {
+  @apply w-full p-3 rounded-xl bg-black/30
+  border border-white/10
+  focus:outline-none focus:ring-2 focus:ring-cyan-500;
+}
